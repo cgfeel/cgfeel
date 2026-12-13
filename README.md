@@ -36,4 +36,4 @@ https://github.com/cgfeel/laravel-rotate-captcha
 
 ---
 
-<img width="105" height="110" alt="image" src="https://github.com/user-attachments/assets/7cb43116-d589-4223-945e-383e27ff6453" />
+<img width="188" height="168" alt="image" src="https://github.com/user-attachments/assets/b3568aa5-d468-410d-b8ea-ad4567f99d21" />
