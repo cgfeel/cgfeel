@@ -46,7 +46,7 @@ https://github.com/cgfeel/laravel-rotate-captcha
 
 <img width="200" alt="1f9ead17df2b287dd37e16c551a7e118_compress" src="https://github.com/user-attachments/assets/944e2d11-e5ad-48d9-bfda-80d2b80683dd" />
 
-Telegram (cgfeel)：
+电报 (Telegram)：cgfeeel
 
 <img width="200" alt="cadef81640fb0429170f10e16075b7cc_compress" src="https://github.com/user-attachments/assets/dc74a129-6974-4ec7-a691-b4ba33de13eb" />
 
