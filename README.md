@@ -36,4 +36,17 @@ https://github.com/cgfeel/laravel-rotate-captcha
 
 ---
 
-<img width="77" height="47" alt="image" src="https://github.com/user-attachments/assets/c679f7bf-998d-4b57-a39b-6cb3331310fb" />
+找工作中，欢迎雇主联系
+
+邮箱 (email)：`cgfeel@gmail.com`
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/e052204c-c585-49ec-b14b-c3bbc87de031" />
+
+微信 (wechat)：`donglin2048`
+
+<img width="200" alt="1f9ead17df2b287dd37e16c551a7e118_compress" src="https://github.com/user-attachments/assets/944e2d11-e5ad-48d9-bfda-80d2b80683dd" />
+
+Telegram (cgfeel)：
+
+<img width="200" alt="cadef81640fb0429170f10e16075b7cc_compress" src="https://github.com/user-attachments/assets/dc74a129-6974-4ec7-a691-b4ba33de13eb" />
+
