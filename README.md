@@ -4,6 +4,10 @@
 
 ## 开源项目
 
+https://github.com/cgfeel/legopie-studio
+
+- AI Studio，持续更新中，将免费提供一个 AIGC 工作站
+
 https://github.com/cgfeel/chanding
 
 - 谗鼎：Fork 仓库在线编辑 JSON 即可自动部署 MOCK 到 cloudflare
