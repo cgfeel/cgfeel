@@ -44,7 +44,7 @@ https://github.com/cgfeel/laravel-rotate-captcha
 
 邮箱 (email)：`cgfeel@gmail.com`
 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/e052204c-c585-49ec-b14b-c3bbc87de031" />
+<img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/e052204c-c585-49ec-b14b-c3bbc87de031" />
 
 微信 (wechat)：`donglin2048`
 
