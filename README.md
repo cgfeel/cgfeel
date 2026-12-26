@@ -42,17 +42,31 @@ https://github.com/cgfeel/laravel-rotate-captcha
 
 找工作中，欢迎雇主联系
 
-邮箱 (email)：`cgfeel@gmail.com`
-
-<img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/e052204c-c585-49ec-b14b-c3bbc87de031" />
-
-微信 (wechat)：`donglin2048`
-
-<img width="200" alt="1f9ead17df2b287dd37e16c551a7e118_compress" src="https://github.com/user-attachments/assets/944e2d11-e5ad-48d9-bfda-80d2b80683dd" />
-
-电报 (Telegram)：cgfeeel
-
-<img width="200" alt="cadef81640fb0429170f10e16075b7cc_compress" src="https://github.com/user-attachments/assets/dc74a129-6974-4ec7-a691-b4ba33de13eb" />
+<table>
+  <thead>
+    <tr>
+      <th align="center">邮箱 (email)</th>
+      <th align="center">微信 (wechat)</th>
+      <th align="center">电报 (Telegram)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
+        <p><code>cgfeel@gmail.com</code></p>
+        <p><img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/e052204c-c585-49ec-b14b-c3bbc87de031" /></p>
+      </td>
+      <td align="center" valign="top">
+        <p><code>donglin2048</code></p>
+        <p><img width="80" alt="1f9ead17df2b287dd37e16c551a7e118_compress" src="https://github.com/user-attachments/assets/944e2d11-e5ad-48d9-bfda-80d2b80683dd" /></p>
+      </td>
+      <td align="center" valign="top">
+        <p><code>cgfeeel</code></p>
+        <p><img width="80" alt="cadef81640fb0429170f10e16075b7cc_compress" src="https://github.com/user-attachments/assets/dc74a129-6974-4ec7-a691-b4ba33de13eb" /></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
