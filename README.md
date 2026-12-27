@@ -72,7 +72,7 @@ https://github.com/cgfeel/laravel-rotate-captcha
 
 1. 精通 React、NextJS 等前端框架，完整开发并在全球节点发布多个项目。
 2. 从 0-1 搭建内部体系，OpenVPN + WireGuardm, 飞书 OICD, gitlab CI/CD，registry 镜像仓 + KMS (infisical)
-3. 能够将上万数仓成本（langfuse, sentry, prometheus）压缩至每月 20 美元，约我面试提供方案
+3. 能够将上万数仓成本（langfuse, sentry, prometheus）压缩趋近于 0，约我面试提供方案
 4. 能够充分利用 cloudflare, vercel, edge one
 5. 做过 GA4, X, posthog, ads, yandex, meta 埋点跟踪，独自研究了埋点系统，能够保证无论时隔多久，工作人员换了几拨，都能够1分钟内，精准说出各个平台指定事件埋点，约我面试提供方案（附送 sentry 数据过滤）
 6. 会滚动、蓝绿平滑、排空模式发布，能够根据不同的服务，最大保障服务可用性
